@@ -78,9 +78,9 @@ npm run dev
 
 ---
 
-## 📜 开源协议
+## 📜 许可证
 
-本项目采用 MIT 协议。
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
 
 ---
 
